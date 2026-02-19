@@ -1,0 +1,11 @@
+openai
+rank-bm25
+pinecone-client
+faiss-cpu
+sentence-transformers
+langchain
+langgraph
+fastapi
+uvicorn
+mlflow
+ragas
